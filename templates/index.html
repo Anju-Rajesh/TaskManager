@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Taskflow | Professional Task Management</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <!-- Icons (Phosphor Icons) -->
+    <script src="https://unpkg.com/@phosphor-icons/web"></script>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="app-container">
+        <!-- Top Header -->
+        <header class="app-header">
+            <div class="header-content">
+                <div class="logo">
+                    <i class="ph-fill ph-check-circle"></i>
+                    <span>Taskflow</span>
+                </div>
+                <div class="header-actions">
+                    <div class="avatar"><i class="ph ph-user"></i></div>
+                </div>
+            </div>
+        </header>
+
+        <main class="app-main">
+            <div class="main-content">
+                <div class="dashboard-header">
+                    <div>
+                        <h1 class="page-title">My Tasks</h1>
+                        <p class="page-subtitle">Manage your daily tasks and boost your productivity.</p>
+                    </div>
+                </div>
+
+                <div class="task-board">
+                    <!-- Task Input Section -->
+                    <div class="task-input-card">
+                        <div class="input-group">
+                            <input type="text" id="title" placeholder="What needs to be done?" autocomplete="off">
+                            <textarea id="description" placeholder="Add a description (optional)" rows="1"></textarea>
+                        </div>
+                        <div class="input-actions">
+                            <button class="btn btn-primary" onclick="addTask()">
+                                <i class="ph-bold ph-plus"></i> Add Task
+                            </button>
+                        </div>
+                    </div>
+
+                    <!-- Filters Section -->
+                    <div class="filters-container">
+                        <div class="filters">
+                            <button class="filter-btn active" id="filter-all" onclick="filterTasks('all')">All Tasks</button>
+                            <button class="filter-btn" id="filter-pending" onclick="filterTasks('pending')">Pending</button>
+                            <button class="filter-btn" id="filter-completed" onclick="filterTasks('completed')">Completed</button>
+                        </div>
+                        <div class="stats" id="task-stats">
+                            <!-- Stats injected via JS -->
+                        </div>
+                    </div>
+
+                    <!-- Task List Section -->
+                    <div id="task-list" class="task-list">
+                        <!-- Tasks injected via JS -->
+                    </div>
+                </div>
+            </div>
+        </main>
+    </div>
+
+    <script src="{{ url_for('static', filename='js/script.js') }}"></script>
+</body>
+</html>
