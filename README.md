@@ -17,11 +17,6 @@ A simple, modern, and responsive Task Manager application built with Flask and v
 - **Database:** SQLite
 - **Frontend:** HTML5, CSS3, JavaScript (Vanilla)
 
-## Prerequisites
-
-- Python 3.7+
-- pip (Python package installer)
-
 ## Setup Instructions
 
 1. **Clone the repository:**
@@ -55,18 +50,6 @@ A simple, modern, and responsive Task Manager application built with Flask and v
 5. **Access the application:**
    Open your web browser and navigate to `http://127.0.0.1:5000/`.
 
-## API Endpoints
-
-The backend provides the following RESTful API endpoints:
-
-| Method | Endpoint | Description |
-| :--- | :--- | :--- |
-| `GET` | `/` | Returns the main web interface (index.html). |
-| `GET` | `/tasks` | Retrieves a list of all tasks. |
-| `POST` | `/tasks` | Creates a new task. Requires a JSON payload with `title` and optionally `description`. |
-| `PUT` | `/tasks/<id>` | Updates an existing task by its ID. Requires a JSON payload with `title` and/or `description`. |
-| `DELETE` | `/tasks/<id>`| Deletes a task by its ID. |
-| `PATCH` | `/tasks/<id>/complete` | Toggles the completion status of a task by its ID. |
 
 ## Project Structure
 
@@ -85,6 +68,3 @@ task manager/
     └── index.html       # Main application interface
 ```
 
-## License
-
-This project is open-source and available under the MIT License.
